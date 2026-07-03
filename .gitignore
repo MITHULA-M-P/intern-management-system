@@ -1,0 +1,22 @@
+# Environment variables
+.env
+
+# Go build files
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Go coverage
+*.out
+
+# IDE files
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
